@@ -1,3 +1,4 @@
+### CODE SNIPPET FOR INVOICE CREATION
 ```cs
  var createInvoiceModel = new CreateInvoiceModel
             {
